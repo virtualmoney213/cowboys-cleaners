@@ -1,0 +1,1563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cowboys Cleaners | Luxury Garment Care · DFW</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@400;600;700&display=swap" rel="stylesheet" />
+  <script src="https://www.paypal.com/sdk/js?client-id=Ae-xUdcPJhIE6Ah7DjS0ekor-0RDdYSV1f_6I277c-gkSzew9oYvMX6H7_NDCIMi2VT5IQuGAxHOQ3qa&vault=true&intent=subscription" data-sdk-integration-source="button-factory"></script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy: #0a0f1e;
+      --navy-mid: #111827;
+      --navy-light: #1a2540;
+      --gold: #c9a84c;
+      --gold-light: #e8c97a;
+      --gold-pale: #f5e6b8;
+      --cream: #faf6ee;
+      --white: #ffffff;
+      --gray: #8a8fa8;
+      --star: #c9a84c;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Barlow', sans-serif;
+      background: var(--navy);
+      color: var(--cream);
+      overflow-x: hidden;
+    }
+
+    /* ── LIMITED OFFER ── */
+    .limited-offer-banner {
+      position: relative; z-index: 200;
+      background: linear-gradient(135deg, #7b1c1c, #a52020);
+      color: #fff;
+      text-align: center;
+      padding: 0.7rem 2rem;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.8rem; letter-spacing: 0.18em;
+      text-transform: uppercase; font-weight: 600;
+    }
+    .limited-offer-banner span { color: var(--gold-light); }
+    .countdown { display: inline-flex; gap: 0.5rem; margin-left: 1rem; align-items: center; }
+    .cd-block {
+      background: rgba(0,0,0,0.3); border-radius: 3px;
+      padding: 0.1rem 0.4rem;
+      font-size: 0.85rem; font-weight: 700; color: #fff;
+      min-width: 28px; text-align: center;
+    }
+    .cd-sep { color: var(--gold); font-weight: 700; }
+
+    .limited-offer-tag {
+      background: linear-gradient(135deg, rgba(165,32,32,0.15), rgba(165,32,32,0.08));
+      border: 1px solid rgba(165,32,32,0.4);
+      color: #ff8a8a;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.72rem; letter-spacing: 0.15em;
+      text-transform: uppercase; font-weight: 600;
+      padding: 0.4rem 0.75rem;
+      border-radius: 3px;
+      margin-bottom: 1.2rem;
+      display: inline-block;
+    }
+    .gold-offer {
+      background: linear-gradient(135deg, rgba(201,168,76,0.15), rgba(201,168,76,0.05));
+      border-color: rgba(201,168,76,0.4);
+      color: var(--gold-light);
+    }
+
+    /* ── STAR FIELD ── */
+    .starfield {
+      position: fixed; top: 0; left: 0;
+      width: 100%; height: 100%;
+      pointer-events: none; z-index: 0;
+      overflow: hidden;
+    }
+    .starfield::before, .starfield::after {
+      content: '';
+      position: absolute; top: 0; left: 0;
+      width: 200%; height: 200%;
+      background-image:
+        radial-gradient(1px 1px at 10% 20%, rgba(201,168,76,0.4) 0%, transparent 100%),
+        radial-gradient(1px 1px at 30% 50%, rgba(255,255,255,0.2) 0%, transparent 100%),
+        radial-gradient(1px 1px at 50% 10%, rgba(201,168,76,0.3) 0%, transparent 100%),
+        radial-gradient(1px 1px at 70% 40%, rgba(255,255,255,0.15) 0%, transparent 100%),
+        radial-gradient(1px 1px at 90% 70%, rgba(201,168,76,0.25) 0%, transparent 100%),
+        radial-gradient(1px 1px at 20% 80%, rgba(255,255,255,0.1) 0%, transparent 100%),
+        radial-gradient(1px 1px at 60% 90%, rgba(201,168,76,0.2) 0%, transparent 100%),
+        radial-gradient(1px 1px at 80% 15%, rgba(255,255,255,0.2) 0%, transparent 100%),
+        radial-gradient(1px 1px at 45% 65%, rgba(201,168,76,0.3) 0%, transparent 100%),
+        radial-gradient(1px 1px at 15% 45%, rgba(255,255,255,0.15) 0%, transparent 100%);
+      background-size: 200px 200px, 180px 300px, 250px 150px, 220px 280px, 190px 200px, 240px 320px, 170px 180px, 210px 260px, 160px 290px, 230px 170px;
+      animation: twinkle 8s ease-in-out infinite alternate;
+    }
+    .starfield::after {
+      background-size: 150px 250px, 280px 160px, 200px 340px, 170px 220px, 260px 180px, 190px 300px, 220px 140px, 180px 270px, 240px 190px, 160px 310px;
+      animation-duration: 12s; animation-direction: alternate-reverse;
+    }
+    @keyframes twinkle {
+      0% { opacity: 0.6; } 100% { opacity: 1; }
+    }
+
+    /* ── NAV ── */
+    nav {
+      position: sticky; top: 0; left: 0; right: 0; z-index: 100;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 1.2rem 3rem;
+      background: rgba(10,15,30,0.98);
+      border-bottom: 1px solid rgba(201,168,76,0.15);
+      backdrop-filter: blur(10px);
+    }
+    .nav-logo {
+      display: flex; align-items: center; gap: 0.75rem;
+    }
+    .nav-star { font-size: 1.8rem; line-height: 1; }
+    .nav-brand {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.3rem; font-weight: 700;
+      color: var(--gold-light);
+      letter-spacing: 0.02em;
+      line-height: 1.1;
+    }
+    .nav-sub {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.6rem; letter-spacing: 0.25em;
+      text-transform: uppercase; color: var(--gray);
+    }
+    .nav-links {
+      display: flex; gap: 2.5rem; list-style: none;
+    }
+    .nav-links a {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.8rem; letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--cream); opacity: 0.7;
+      text-decoration: none;
+      transition: opacity 0.2s, color 0.2s;
+    }
+    .nav-links a:hover { opacity: 1; color: var(--gold-light); }
+    .nav-cta {
+      background: var(--gold);
+      color: var(--navy) !important;
+      opacity: 1 !important;
+      padding: 0.5rem 1.2rem;
+      border-radius: 2px;
+      font-weight: 600 !important;
+      transition: background 0.2s !important;
+    }
+    .nav-cta:hover { background: var(--gold-light) !important; }
+
+    /* ── HERO ── */
+    .hero {
+      position: relative; z-index: 1;
+      min-height: 100vh;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      text-align: center;
+      padding: 4rem 2rem 4rem;
+      background: radial-gradient(ellipse 80% 60% at 50% 40%, rgba(201,168,76,0.06) 0%, transparent 70%);
+    }
+    .hero-eyebrow {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.75rem; letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1.5rem;
+      opacity: 0; animation: fadeUp 0.8s 0.2s forwards;
+    }
+    .hero-star {
+      font-size: 4rem; line-height: 1;
+      margin-bottom: 1rem;
+      filter: drop-shadow(0 0 20px rgba(201,168,76,0.6));
+      opacity: 0; animation: fadeUp 0.8s 0.4s forwards;
+    }
+    .hero-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(3rem, 8vw, 7rem);
+      font-weight: 900;
+      line-height: 1;
+      color: var(--white);
+      margin-bottom: 0.3rem;
+      opacity: 0; animation: fadeUp 0.8s 0.5s forwards;
+    }
+    .hero-title span { color: var(--gold-light); font-style: italic; }
+    .hero-title-sub {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.2rem, 3vw, 2.2rem);
+      font-weight: 400; font-style: italic;
+      color: var(--gold);
+      margin-bottom: 2rem;
+      opacity: 0; animation: fadeUp 0.8s 0.65s forwards;
+    }
+    .hero-divider {
+      width: 80px; height: 1px;
+      background: linear-gradient(to right, transparent, var(--gold), transparent);
+      margin: 0 auto 2rem;
+      opacity: 0; animation: fadeUp 0.8s 0.75s forwards;
+    }
+    .hero-desc {
+      font-size: 1.1rem; font-weight: 300;
+      color: rgba(250,246,238,0.75);
+      max-width: 540px; line-height: 1.7;
+      margin-bottom: 3rem;
+      opacity: 0; animation: fadeUp 0.8s 0.85s forwards;
+    }
+    .hero-badges {
+      display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap;
+      margin-bottom: 3rem;
+      opacity: 0; animation: fadeUp 0.8s 0.95s forwards;
+    }
+    .badge {
+      display: flex; align-items: center; gap: 0.5rem;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.75rem; letter-spacing: 0.12em;
+      text-transform: uppercase; color: var(--gray);
+    }
+    .badge-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--gold); }
+    .hero-btns {
+      display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;
+      opacity: 0; animation: fadeUp 0.8s 1.05s forwards;
+    }
+    .btn-primary {
+      background: var(--gold);
+      color: var(--navy);
+      padding: 1rem 2.5rem;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.85rem; letter-spacing: 0.2em;
+      text-transform: uppercase; font-weight: 600;
+      border: none; cursor: pointer; border-radius: 2px;
+      text-decoration: none; display: inline-block;
+      transition: background 0.2s, transform 0.2s;
+    }
+    .btn-primary:hover { background: var(--gold-light); transform: translateY(-2px); }
+    .btn-outline {
+      background: transparent;
+      color: var(--cream);
+      padding: 1rem 2.5rem;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.85rem; letter-spacing: 0.2em;
+      text-transform: uppercase; font-weight: 600;
+      border: 1px solid rgba(201,168,76,0.4); cursor: pointer; border-radius: 2px;
+      text-decoration: none; display: inline-block;
+      transition: border-color 0.2s, color 0.2s;
+    }
+    .btn-outline:hover { border-color: var(--gold); color: var(--gold-light); }
+
+    /* ── SECTION SHARED ── */
+    section { position: relative; z-index: 1; }
+    .section-label {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.7rem; letter-spacing: 0.3em;
+      text-transform: uppercase; color: var(--gold);
+      margin-bottom: 1rem;
+    }
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      font-weight: 700; color: var(--white);
+      line-height: 1.2;
+      margin-bottom: 1rem;
+    }
+    .section-title em { font-style: italic; color: var(--gold-light); }
+    .section-desc {
+      font-size: 1rem; font-weight: 300;
+      color: rgba(250,246,238,0.65);
+      max-width: 560px; line-height: 1.7;
+    }
+
+    /* ── HOW IT WORKS ── */
+    .how {
+      padding: 6rem 3rem;
+      background: linear-gradient(to bottom, transparent, rgba(26,37,64,0.4), transparent);
+    }
+    .how-inner { max-width: 1100px; margin: 0 auto; }
+    .how-header { text-align: center; margin-bottom: 4rem; }
+    .how-steps {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 2rem;
+    }
+    .step {
+      text-align: center; padding: 2.5rem 1.5rem;
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(201,168,76,0.12);
+      border-radius: 4px;
+      transition: border-color 0.3s, background 0.3s;
+    }
+    .step:hover { border-color: rgba(201,168,76,0.4); background: rgba(201,168,76,0.04); }
+    .step-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem; font-weight: 900;
+      color: rgba(201,168,76,0.2);
+      line-height: 1; margin-bottom: 1rem;
+    }
+    .step-icon { font-size: 2rem; margin-bottom: 1rem; }
+    .step h3 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 1rem; letter-spacing: 0.12em;
+      text-transform: uppercase; color: var(--gold-light);
+      margin-bottom: 0.75rem;
+    }
+    .step p { font-size: 0.9rem; color: var(--gray); line-height: 1.6; }
+
+    /* ── COMPARISON TABLE ── */
+    .compare-wrap {
+      overflow-x: auto;
+      border-radius: 8px;
+      border: 1px solid rgba(201,168,76,0.2);
+    }
+    .compare-table {
+      width: 100%; border-collapse: collapse;
+      min-width: 700px;
+    }
+    .compare-table thead tr {
+      background: rgba(26,37,64,0.8);
+    }
+    .feature-col {
+      width: 34%; padding: 1.5rem 1.25rem;
+      text-align: left;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.7rem; letter-spacing: 0.2em;
+      text-transform: uppercase; color: var(--gold);
+    }
+    .tier-col {
+      width: 22%; padding: 1.25rem 1rem;
+      text-align: center; vertical-align: top;
+      border-left: 1px solid rgba(201,168,76,0.1);
+    }
+    .gold-col { background: rgba(201,168,76,0.06); border-left: 1px solid rgba(201,168,76,0.3) !important; border-right: 1px solid rgba(201,168,76,0.3) !important; }
+    .th-popular {
+      background: var(--gold); color: var(--navy);
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.6rem; letter-spacing: 0.2em;
+      text-transform: uppercase; font-weight: 700;
+      padding: 0.25rem 0.75rem; border-radius: 2px;
+      display: inline-block; margin-bottom: 0.5rem;
+    }
+    .th-tier {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.65rem; letter-spacing: 0.2em;
+      text-transform: uppercase; color: var(--gold);
+      margin-bottom: 0.25rem;
+    }
+    .th-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.1rem; font-weight: 700; color: var(--white);
+      margin-bottom: 0.5rem;
+    }
+    .th-price {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem; font-weight: 900; color: var(--white);
+      line-height: 1; margin-bottom: 0.25rem;
+    }
+    .th-price span { font-size: 0.9rem; color: var(--gray); font-family: 'Barlow', sans-serif; font-weight: 300; }
+    .th-offer {
+      font-size: 0.72rem; color: #ff9a9a;
+      font-family: 'Barlow Condensed', sans-serif;
+      letter-spacing: 0.1em; margin-bottom: 0.75rem;
+    }
+    .th-btn {
+      background: rgba(201,168,76,0.15);
+      border: 1px solid var(--gold);
+      color: var(--gold-light);
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.72rem; letter-spacing: 0.15em;
+      text-transform: uppercase; font-weight: 600;
+      padding: 0.5rem 1rem; border-radius: 2px;
+      cursor: pointer; width: 100%;
+      transition: background 0.2s, color 0.2s;
+    }
+    .th-btn:hover { background: var(--gold); color: var(--navy); }
+    .gold-btn { background: var(--gold); color: var(--navy); }
+    .gold-btn:hover { background: var(--gold-light); }
+
+    .compare-table tbody tr {
+      border-bottom: 1px solid rgba(255,255,255,0.04);
+      transition: background 0.15s;
+    }
+    .compare-table tbody tr:hover { background: rgba(255,255,255,0.02); }
+    .category-row td {
+      background: rgba(201,168,76,0.07);
+      padding: 0.6rem 1.25rem;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.7rem; letter-spacing: 0.2em;
+      text-transform: uppercase; color: var(--gold);
+      border-top: 1px solid rgba(201,168,76,0.15);
+    }
+    .compare-table td {
+      padding: 0.7rem 1.25rem;
+      font-size: 0.85rem; color: rgba(250,246,238,0.75);
+      text-align: center; vertical-align: middle;
+    }
+    .compare-table td.feat {
+      text-align: left; color: var(--cream);
+      font-size: 0.85rem;
+    }
+    .compare-table td.yes { color: var(--gold-light); font-weight: 600; font-size: 1rem; }
+    .compare-table td.no { color: rgba(138,143,168,0.5); font-size: 1rem; }
+    .cta-row td { padding: 1.25rem 1rem; border-top: 1px solid rgba(201,168,76,0.15); }
+
+    /* ── NEW MODAL STYLES ── */
+    .modal-large {
+      max-width: 680px !important;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 2.5rem !important;
+    }
+    .modal-subtitle {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.8rem; letter-spacing: 0.15em;
+      color: #ff9a9a; margin-bottom: 1.5rem;
+    }
+    .modal-sections { display: flex; flex-direction: column; gap: 1.75rem; }
+    .modal-section {
+      border: 1px solid rgba(201,168,76,0.12);
+      border-radius: 6px; padding: 1.25rem;
+      background: rgba(255,255,255,0.02);
+    }
+    .modal-section-label {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.68rem; letter-spacing: 0.25em;
+      text-transform: uppercase; color: var(--gold);
+      margin-bottom: 1rem; padding-bottom: 0.5rem;
+      border-bottom: 1px solid rgba(201,168,76,0.15);
+    }
+    .modal-hint {
+      font-size: 0.8rem; color: var(--gray);
+      margin-bottom: 1rem; line-height: 1.5; font-style: italic;
+    }
+    .modal-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin-bottom: 0.75rem; }
+    .modal-grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0.75rem; margin-bottom: 0.75rem; }
+    .modal-field { display: flex; flex-direction: column; gap: 0.35rem; margin-bottom: 0.75rem; }
+    .modal-field:last-child { margin-bottom: 0; }
+    .modal-field label {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.65rem; letter-spacing: 0.15em;
+      text-transform: uppercase; color: var(--gold);
+    }
+    .modal-field input, .modal-field select, .modal-field textarea {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(201,168,76,0.2);
+      border-radius: 3px;
+      padding: 0.65rem 0.85rem;
+      color: var(--cream); font-family: 'Barlow', sans-serif; font-size: 0.88rem;
+      transition: border-color 0.2s; width: 100%;
+    }
+    .modal-field textarea { resize: vertical; min-height: 80px; }
+    .modal-field input:focus, .modal-field select:focus, .modal-field textarea:focus {
+      outline: none; border-color: var(--gold);
+    }
+    .modal-field select option { background: var(--navy-mid); }
+    .modal-note { font-size: 0.75rem; color: var(--gray); text-align: center; margin-top: 0.75rem; line-height: 1.5; }
+
+    /* ── PLANS (keep for fallback) ── */
+    .plans {
+      padding: 6rem 3rem;
+      background: linear-gradient(135deg, rgba(10,15,30,0.9) 0%, rgba(26,37,64,0.5) 100%);
+    }
+    .plans-inner { max-width: 1100px; margin: 0 auto; }
+    .plans-header { text-align: center; margin-bottom: 4rem; }
+    .plans-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem; align-items: start;
+    }
+    .plan-card {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(201,168,76,0.15);
+      border-radius: 6px;
+      overflow: hidden;
+      transition: transform 0.3s, border-color 0.3s;
+    }
+    .plan-card:hover { transform: translateY(-4px); border-color: rgba(201,168,76,0.4); }
+    .plan-card.featured {
+      border-color: var(--gold);
+      background: rgba(201,168,76,0.05);
+      transform: scale(1.02);
+    }
+    .plan-card.featured:hover { transform: scale(1.02) translateY(-4px); }
+    .plan-badge {
+      background: var(--gold);
+      color: var(--navy);
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.65rem; letter-spacing: 0.25em;
+      text-transform: uppercase; font-weight: 700;
+      padding: 0.4rem 1.5rem;
+      text-align: center;
+    }
+    .plan-header { padding: 2rem 2rem 1.5rem; border-bottom: 1px solid rgba(201,168,76,0.1); }
+    .plan-tier {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.7rem; letter-spacing: 0.25em;
+      text-transform: uppercase; color: var(--gold);
+      margin-bottom: 0.5rem;
+    }
+    .plan-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem; font-weight: 700;
+      color: var(--white); margin-bottom: 0.5rem;
+    }
+    .plan-price {
+      display: flex; align-items: baseline; gap: 0.25rem;
+      margin-bottom: 0.5rem;
+    }
+    .plan-dollar { font-size: 1.2rem; color: var(--gold); font-weight: 600; margin-top: 4px; }
+    .plan-amount {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem; font-weight: 900; color: var(--white); line-height: 1;
+    }
+    .plan-period { font-size: 0.85rem; color: var(--gray); }
+    .plan-tagline { font-size: 0.85rem; color: var(--gray); font-style: italic; }
+    .plan-body { padding: 1.5rem 2rem 2rem; }
+    .plan-features { list-style: none; margin-bottom: 2rem; }
+    .plan-features li {
+      display: flex; align-items: flex-start; gap: 0.75rem;
+      padding: 0.5rem 0;
+      font-size: 0.9rem; color: rgba(250,246,238,0.8);
+      border-bottom: 1px solid rgba(255,255,255,0.04);
+    }
+    .plan-features li:last-child { border-bottom: none; }
+    .check { color: var(--gold); font-size: 0.8rem; margin-top: 2px; flex-shrink: 0; }
+    .plan-btn-wrap { min-height: 48px; }
+
+    /* PayPal button overrides */
+    .paypal-btn-container { width: 100%; }
+
+    /* ── SERVICES ── */
+    .services {
+      padding: 6rem 3rem;
+    }
+    .services-inner { max-width: 1100px; margin: 0 auto; }
+    .services-header { margin-bottom: 4rem; }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.5rem;
+    }
+    .service-card {
+      padding: 2rem 1.5rem;
+      background: rgba(255,255,255,0.02);
+      border: 1px solid rgba(201,168,76,0.1);
+      border-radius: 4px;
+      transition: background 0.3s, border-color 0.3s;
+    }
+    .service-card:hover { background: rgba(201,168,76,0.04); border-color: rgba(201,168,76,0.3); }
+    .service-icon { font-size: 2rem; margin-bottom: 1rem; }
+    .service-card h3 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.9rem; letter-spacing: 0.12em;
+      text-transform: uppercase; color: var(--gold-light);
+      margin-bottom: 0.5rem;
+    }
+    .service-card p { font-size: 0.85rem; color: var(--gray); line-height: 1.6; }
+
+    /* ── TESTIMONIALS ── */
+    .testimonials {
+      padding: 6rem 3rem;
+      background: linear-gradient(to bottom, transparent, rgba(26,37,64,0.3), transparent);
+    }
+    .testimonials-inner { max-width: 900px; margin: 0 auto; text-align: center; }
+    .testimonials-header { margin-bottom: 4rem; }
+    .testimonials-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 2rem; }
+    .tcard {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(201,168,76,0.12);
+      border-radius: 4px; padding: 2rem;
+      text-align: left;
+    }
+    .tcard-stars { color: var(--gold); font-size: 0.8rem; margin-bottom: 1rem; letter-spacing: 0.1em; }
+    .tcard-text { font-size: 0.9rem; color: rgba(250,246,238,0.8); line-height: 1.7; font-style: italic; margin-bottom: 1.5rem; }
+    .tcard-author {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.75rem; letter-spacing: 0.15em;
+      text-transform: uppercase; color: var(--gold);
+    }
+
+    /* ── COVERAGE ── */
+    .coverage {
+      padding: 5rem 3rem;
+      text-align: center;
+      border-top: 1px solid rgba(201,168,76,0.1);
+      border-bottom: 1px solid rgba(201,168,76,0.1);
+    }
+    .coverage-inner { max-width: 800px; margin: 0 auto; }
+    .coverage-map {
+      font-size: 4rem; margin: 2rem 0 1rem;
+      filter: drop-shadow(0 0 15px rgba(201,168,76,0.4));
+    }
+    .coverage-cities {
+      display: flex; flex-wrap: wrap; gap: 0.75rem;
+      justify-content: center; margin-top: 2rem;
+    }
+    .city-tag {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.75rem; letter-spacing: 0.15em;
+      text-transform: uppercase;
+      padding: 0.4rem 1rem;
+      border: 1px solid rgba(201,168,76,0.25);
+      border-radius: 2px; color: var(--gray);
+    }
+
+    /* ── SCHEDULE VISUAL ── */
+    .schedule-visual {
+      margin-top: 4rem;
+      text-align: center;
+    }
+    .schedule-label {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.7rem; letter-spacing: 0.3em;
+      text-transform: uppercase; color: var(--gold);
+      margin-bottom: 1.5rem;
+    }
+    .schedule-track {
+      display: flex; flex-wrap: wrap;
+      justify-content: center; gap: 0.75rem;
+      margin-bottom: 1.5rem;
+    }
+    .schedule-day {
+      display: flex; flex-direction: column;
+      align-items: center; gap: 0.4rem;
+      padding: 1.25rem 1rem;
+      border-radius: 6px; min-width: 90px;
+      border: 1px solid transparent;
+      transition: transform 0.2s;
+    }
+    .schedule-day:hover { transform: translateY(-3px); }
+    .pickup-day {
+      background: rgba(201,168,76,0.08);
+      border-color: rgba(201,168,76,0.3);
+    }
+    .clean-day {
+      background: rgba(255,255,255,0.04);
+      border-color: rgba(255,255,255,0.1);
+    }
+    .delivery-day {
+      background: rgba(100,200,120,0.08);
+      border-color: rgba(100,200,120,0.3);
+    }
+    .sd-icon { font-size: 1.5rem; }
+    .sd-name {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.8rem; letter-spacing: 0.1em;
+      text-transform: uppercase; color: var(--cream);
+      font-weight: 600;
+    }
+    .sd-tag {
+      font-size: 0.65rem; letter-spacing: 0.1em;
+      text-transform: uppercase;
+      font-family: 'Barlow Condensed', sans-serif;
+    }
+    .pickup-day .sd-tag { color: var(--gold); }
+    .clean-day .sd-tag { color: var(--gray); }
+    .delivery-day .sd-tag { color: #7dcf8e; }
+    .schedule-note {
+      font-size: 0.88rem; color: rgba(250,246,238,0.6);
+      max-width: 540px; margin: 0 auto;
+      line-height: 1.7; font-style: italic;
+      border-top: 1px solid rgba(201,168,76,0.15);
+      padding-top: 1.25rem;
+    }
+
+    /* ── DROP-OFF LOCATIONS ── */
+    .dropoff-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+      margin-top: 0.5rem;
+    }
+    .dropoff-card {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(201,168,76,0.15);
+      border-radius: 6px;
+      padding: 2rem 1.75rem;
+      text-align: left;
+      transition: border-color 0.3s, background 0.3s, transform 0.3s;
+    }
+    .dropoff-card:hover {
+      border-color: rgba(201,168,76,0.4);
+      background: rgba(201,168,76,0.04);
+      transform: translateY(-3px);
+    }
+    .dropoff-card.featured-location {
+      border-color: var(--gold);
+      background: rgba(201,168,76,0.06);
+    }
+    .dropoff-icon { font-size: 1.8rem; margin-bottom: 0.75rem; }
+    .dropoff-num {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.65rem; letter-spacing: 0.25em;
+      text-transform: uppercase; color: var(--gold);
+      margin-bottom: 0.4rem;
+    }
+    .dropoff-card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.2rem; font-weight: 700;
+      color: var(--white); margin-bottom: 0.6rem;
+    }
+    .dropoff-card p {
+      font-size: 0.88rem; color: var(--gray);
+      line-height: 1.7; margin-bottom: 1.25rem;
+    }
+    .dropoff-link {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.75rem; letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(201,168,76,0.3);
+      padding-bottom: 2px;
+      transition: color 0.2s, border-color 0.2s;
+    }
+    .dropoff-link:hover { color: var(--white); border-color: var(--white); }
+
+    /* ── FOOTER ── */
+    footer {
+      padding: 4rem 3rem 2rem;
+      background: rgba(5, 8, 18, 0.9);
+      border-top: 1px solid rgba(201,168,76,0.15);
+    }
+    .footer-inner { max-width: 1100px; margin: 0 auto; }
+    .footer-top {
+      display: flex; justify-content: space-between; align-items: flex-start;
+      flex-wrap: wrap; gap: 3rem; margin-bottom: 3rem;
+    }
+    .footer-brand .nav-brand { font-size: 1.6rem; }
+    .footer-brand p { font-size: 0.85rem; color: var(--gray); margin-top: 0.75rem; max-width: 260px; line-height: 1.6; }
+    .footer-col h4 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.7rem; letter-spacing: 0.25em;
+      text-transform: uppercase; color: var(--gold);
+      margin-bottom: 1rem;
+    }
+    .footer-col ul { list-style: none; }
+    .footer-col ul li { margin-bottom: 0.5rem; }
+    .footer-col ul li a, .footer-col ul li span {
+      font-size: 0.85rem; color: var(--gray); text-decoration: none;
+      transition: color 0.2s;
+    }
+    .footer-col ul li a:hover { color: var(--cream); }
+    .footer-bottom {
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 1rem;
+      padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.06);
+    }
+    .footer-bottom p { font-size: 0.8rem; color: rgba(138,143,168,0.6); }
+
+    /* ── MODAL ── */
+    .modal-overlay {
+      display: none; position: fixed; inset: 0; z-index: 1000;
+      background: rgba(5,8,18,0.92);
+      backdrop-filter: blur(8px);
+      align-items: center; justify-content: center;
+      padding: 2rem;
+    }
+    .modal-overlay.open { display: flex; }
+    .modal {
+      background: var(--navy-mid);
+      border: 1px solid rgba(201,168,76,0.3);
+      border-radius: 8px;
+      padding: 3rem;
+      max-width: 500px; width: 100%;
+      position: relative;
+      animation: modalIn 0.3s ease;
+    }
+    @keyframes modalIn {
+      from { opacity: 0; transform: scale(0.95) translateY(10px); }
+      to { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    .modal-close {
+      position: absolute; top: 1rem; right: 1.5rem;
+      background: none; border: none; color: var(--gray);
+      font-size: 1.5rem; cursor: pointer;
+      transition: color 0.2s;
+    }
+    .modal-close:hover { color: var(--cream); }
+    .modal h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem; color: var(--white);
+      margin-bottom: 0.5rem;
+    }
+    .modal-tier {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.7rem; letter-spacing: 0.25em;
+      text-transform: uppercase; color: var(--gold);
+      margin-bottom: 1.5rem;
+    }
+    .modal-form { display: flex; flex-direction: column; gap: 1rem; margin-bottom: 1.5rem; }
+    .modal-field { display: flex; flex-direction: column; gap: 0.4rem; }
+    .modal-field label {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.7rem; letter-spacing: 0.15em;
+      text-transform: uppercase; color: var(--gold);
+    }
+    .modal-field input, .modal-field select {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(201,168,76,0.2);
+      border-radius: 3px;
+      padding: 0.75rem 1rem;
+      color: var(--cream); font-family: 'Barlow', sans-serif; font-size: 0.9rem;
+      transition: border-color 0.2s;
+    }
+    .modal-field input:focus, .modal-field select:focus {
+      outline: none; border-color: var(--gold);
+    }
+    .modal-field select option { background: var(--navy-mid); }
+    .modal-paypal-area { margin-top: 0.5rem; }
+    .modal-note { font-size: 0.78rem; color: var(--gray); text-align: center; margin-top: 1rem; line-height: 1.5; }
+
+    /* ── ANIMATIONS ── */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ── GOLD LINE DECORATIONS ── */
+    .gold-line {
+      width: 40px; height: 2px;
+      background: var(--gold);
+      margin: 1.5rem 0;
+    }
+    .gold-line.center { margin: 1.5rem auto; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 768px) {
+      nav { padding: 1rem 1.5rem; }
+      .nav-links { display: none; }
+      .how, .plans, .services, .testimonials, .coverage { padding: 4rem 1.5rem; }
+      footer { padding: 3rem 1.5rem 1.5rem; }
+      .plan-card.featured { transform: none; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- LIMITED OFFER BANNER -->
+<div class="limited-offer-banner">
+  🔥 <span>Limited Launch Offer:</span> First month at 50% off — Ends in
+  <div class="countdown">
+    <span class="cd-block" id="cd-h">00</span><span class="cd-sep">:</span>
+    <span class="cd-block" id="cd-m">00</span><span class="cd-sep">:</span>
+    <span class="cd-block" id="cd-s">00</span>
+  </div>
+</div>
+
+<div class="starfield"></div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">
+    <div class="nav-star">⭐</div>
+    <div>
+      <div class="nav-brand">Cowboys Cleaners</div>
+      <div class="nav-sub">Luxury Garment Care · DFW</div>
+    </div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#how">How It Works</a></li>
+    <li><a href="#plans">Membership</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#plans" class="nav-cta">Join Now</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <p class="hero-eyebrow">★ Dallas · Fort Worth · Arlington · Mansfield ★</p>
+  <div class="hero-star">🤠</div>
+  <h1 class="hero-title">Cowboys<br><span>Cleaners</span></h1>
+  <p class="hero-title-sub">White-Glove Garment Care, Delivered.</p>
+  <div class="hero-divider"></div>
+  <p class="hero-desc">
+    The DFW Metroplex's most elite dry cleaning membership. We pick up, expertly clean, and deliver your garments — so you stay sharp without lifting a finger.
+  </p>
+  <div class="hero-badges">
+    <div class="badge"><div class="badge-dot"></div>Free Pickup & Delivery</div>
+    <div class="badge"><div class="badge-dot"></div>24hr Turnaround</div>
+    <div class="badge"><div class="badge-dot"></div>Designer Garment Specialists</div>
+    <div class="badge"><div class="badge-dot"></div>No Contracts</div>
+  </div>
+  <div class="hero-btns">
+    <a href="#plans" class="btn-primary">View Memberships</a>
+    <a href="#how" class="btn-outline">How It Works</a>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how" id="how">
+  <div class="how-inner">
+    <div class="how-header">
+      <p class="section-label">★ The Process</p>
+      <h2 class="section-title">Effortless From<br><em>Start to Finish</em></h2>
+      <div class="gold-line center"></div>
+      <p class="section-desc" style="margin: 0 auto;">Your wardrobe deserves a concierge. Here's how Cowboys Cleaners works.</p>
+    </div>
+    <div class="how-steps">
+      <div class="step">
+        <div class="step-num">01</div>
+        <div class="step-icon">📱</div>
+        <h3>Schedule Your Day</h3>
+        <p>Choose your preferred pickup day — <strong style="color:var(--gold-light)">Monday, Tuesday, or Wednesday</strong>. We'll lock you in on a recurring weekly slot that works for your schedule.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <div class="step-icon">🚗</div>
+        <h3>We Pick Up</h3>
+        <p>Our uniformed valet arrives at your door, office, or building concierge with branded garment bags — ready to collect your items.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <div class="step-icon">👔</div>
+        <h3>Expert Care</h3>
+        <p>Every item is inspected, tagged, and cleaned by our master garment specialists at our Park Springs plant. No shortcuts, ever.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">04</div>
+        <div class="step-icon">✨</div>
+        <h3>Delivered & Collected</h3>
+        <p>Your clean garments are delivered <strong style="color:var(--gold-light)">Thursday, Friday, or Saturday</strong> — and we collect your next batch at the same time. One seamless handoff, every week.</p>
+      </div>
+    </div>
+
+    <!-- SCHEDULE VISUAL -->
+    <div class="schedule-visual">
+      <div class="schedule-label">★ Your Weekly Rhythm</div>
+      <div class="schedule-track">
+        <div class="schedule-day pickup-day">
+          <div class="sd-icon">🚗</div>
+          <div class="sd-name">Monday</div>
+          <div class="sd-tag">Pickup</div>
+        </div>
+        <div class="schedule-day pickup-day">
+          <div class="sd-icon">🚗</div>
+          <div class="sd-name">Tuesday</div>
+          <div class="sd-tag">Pickup</div>
+        </div>
+        <div class="schedule-day pickup-day">
+          <div class="sd-icon">🚗</div>
+          <div class="sd-name">Wednesday</div>
+          <div class="sd-tag">Pickup</div>
+        </div>
+        <div class="schedule-day clean-day">
+          <div class="sd-icon">👔</div>
+          <div class="sd-name">Thursday</div>
+          <div class="sd-tag">Cleaning</div>
+        </div>
+        <div class="schedule-day delivery-day">
+          <div class="sd-icon">✨</div>
+          <div class="sd-name">Thursday</div>
+          <div class="sd-tag">Delivery</div>
+        </div>
+        <div class="schedule-day delivery-day">
+          <div class="sd-icon">✨</div>
+          <div class="sd-name">Friday</div>
+          <div class="sd-tag">Delivery</div>
+        </div>
+        <div class="schedule-day delivery-day">
+          <div class="sd-icon">✨</div>
+          <div class="sd-name">Saturday</div>
+          <div class="sd-tag">Delivery</div>
+        </div>
+      </div>
+      <div class="schedule-note">
+        🔄 At every delivery we collect your next batch — keeping your wardrobe in constant rotation, week after week.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PLANS -->
+<section class="plans" id="plans">
+  <div class="plans-inner">
+    <div class="plans-header">
+      <p class="section-label">★ Membership Tiers</p>
+      <h2 class="section-title">Choose Your<br><em>Level of Service</em></h2>
+      <div class="gold-line center"></div>
+      <p class="section-desc" style="margin: 0 auto;">Flexible monthly memberships. Cancel anytime. All plans include free pickup & delivery within DFW.</p>
+    </div>
+
+    <!-- SIDE-BY-SIDE COMPARISON TABLE -->
+    <div class="compare-wrap">
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th class="feature-col">Features</th>
+            <th class="tier-col silver-col">
+              <div class="th-tier">★ Silver</div>
+              <div class="th-name">The Essential</div>
+              <div class="th-price">$199<span>/mo</span></div>
+              <div class="th-offer">First month $149</div>
+              <button class="th-btn" onclick="openSignup('silver')">Get Started</button>
+            </th>
+            <th class="tier-col gold-col">
+              <div class="th-popular">★ Most Popular</div>
+              <div class="th-tier">★★ Gold</div>
+              <div class="th-name">The Executive</div>
+              <div class="th-price">$299<span>/mo</span></div>
+              <div class="th-offer">First month $249</div>
+              <button class="th-btn gold-btn" onclick="openSignup('gold')">Get Started</button>
+            </th>
+            <th class="tier-col platinum-col">
+              <div class="th-tier">★★★ Platinum</div>
+              <div class="th-name">The Concierge</div>
+              <div class="th-price">$499<span>/mo</span></div>
+              <div class="th-offer">First month $449</div>
+              <button class="th-btn" onclick="openSignup('platinum')">Get Started</button>
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="category-row"><td colspan="4">📦 Garment Limits</td></tr>
+          <tr>
+            <td class="feat">Garments per month</td>
+            <td>15 items</td>
+            <td class="gold-col">30 items</td>
+            <td>Unlimited</td>
+          </tr>
+          <tr>
+            <td class="feat">Additional items (over limit)</td>
+            <td>$12/item</td>
+            <td class="gold-col">$9/item</td>
+            <td>Included</td>
+          </tr>
+
+          <tr class="category-row"><td colspan="4">🚗 Pickup & Delivery</td></tr>
+          <tr>
+            <td class="feat">Pickup days</td>
+            <td>Mon, Tue, or Wed</td>
+            <td class="gold-col">Mon, Tue, or Wed</td>
+            <td>Mon, Tue, or Wed</td>
+          </tr>
+          <tr>
+            <td class="feat">Delivery days</td>
+            <td>Thu, Fri, or Sat</td>
+            <td class="gold-col">Thu, Fri, or Sat</td>
+            <td>Thu, Fri, or Sat</td>
+          </tr>
+          <tr>
+            <td class="feat">Pickup frequency</td>
+            <td>Weekly</td>
+            <td class="gold-col">2x per week</td>
+            <td>On-demand</td>
+          </tr>
+          <tr>
+            <td class="feat">Same-day rush service</td>
+            <td class="no">✕</td>
+            <td class="gold-col no">✕</td>
+            <td class="yes">✔</td>
+          </tr>
+
+          <tr class="category-row"><td colspan="4">⏱ Turnaround</td></tr>
+          <tr>
+            <td class="feat">Standard turnaround</td>
+            <td>48 hours</td>
+            <td class="gold-col">24 hours</td>
+            <td>24 hours</td>
+          </tr>
+          <tr>
+            <td class="feat">Rush turnaround</td>
+            <td class="no">✕</td>
+            <td class="gold-col">+$25 fee</td>
+            <td>Same day</td>
+          </tr>
+
+          <tr class="category-row"><td colspan="4">👔 Garment Care</td></tr>
+          <tr>
+            <td class="feat">Standard dry cleaning & press</td>
+            <td class="yes">✔</td>
+            <td class="gold-col yes">✔</td>
+            <td class="yes">✔</td>
+          </tr>
+          <tr>
+            <td class="feat">Dress shirts laundered & pressed</td>
+            <td class="yes">✔</td>
+            <td class="gold-col yes">✔</td>
+            <td class="yes">✔</td>
+          </tr>
+          <tr>
+            <td class="feat">Stain pre-treatment</td>
+            <td class="yes">✔</td>
+            <td class="gold-col yes">✔</td>
+            <td class="yes">✔</td>
+          </tr>
+          <tr>
+            <td class="feat">Advanced stain & spot treatment</td>
+            <td class="no">✕</td>
+            <td class="gold-col yes">✔</td>
+            <td class="yes">✔</td>
+          </tr>
+          <tr>
+            <td class="feat">Designer & couture handling</td>
+            <td class="no">✕</td>
+            <td class="gold-col no">✕</td>
+            <td class="yes">✔</td>
+          </tr>
+          <tr>
+            <td class="feat">Leather, suede & fur care</td>
+            <td class="no">✕</td>
+            <td class="gold-col no">✕</td>
+            <td class="yes">✔</td>
+          </tr>
+          <tr>
+            <td class="feat">Wedding gowns & formalwear</td>
+            <td class="no">✕</td>
+            <td class="gold-col no">✕</td>
+            <td class="yes">✔</td>
+          </tr>
+          <tr>
+            <td class="feat">Household items (comforters, drapes)</td>
+            <td class="no">✕</td>
+            <td class="gold-col no">✕</td>
+            <td class="yes">✔</td>
+          </tr>
+          <tr>
+            <td class="feat">Minor alterations & repairs</td>
+            <td class="no">✕</td>
+            <td class="gold-col no">✕</td>
+            <td class="yes">✔</td>
+          </tr>
+          <tr>
+            <td class="feat">Wardrobe season rotation</td>
+            <td class="no">✕</td>
+            <td class="gold-col no">✕</td>
+            <td class="yes">✔</td>
+          </tr>
+
+          <tr class="category-row"><td colspan="4">⭐ Extras & Perks</td></tr>
+          <tr>
+            <td class="feat">Branded garment bags</td>
+            <td class="yes">✔</td>
+            <td class="gold-col yes">✔</td>
+            <td class="yes">✔</td>
+          </tr>
+          <tr>
+            <td class="feat">SMS order notifications</td>
+            <td class="yes">✔</td>
+            <td class="gold-col yes">✔</td>
+            <td class="yes">✔</td>
+          </tr>
+          <tr>
+            <td class="feat">Photo inventory per item</td>
+            <td class="no">✕</td>
+            <td class="gold-col yes">✔</td>
+            <td class="yes">✔</td>
+          </tr>
+          <tr>
+            <td class="feat">Dedicated customer line</td>
+            <td class="no">✕</td>
+            <td class="gold-col yes">✔</td>
+            <td class="yes">✔</td>
+          </tr>
+          <tr>
+            <td class="feat">Dedicated account manager</td>
+            <td class="no">✕</td>
+            <td class="gold-col no">✕</td>
+            <td class="yes">✔</td>
+          </tr>
+          <tr>
+            <td class="feat">Custom care instructions on file</td>
+            <td class="yes">✔</td>
+            <td class="gold-col yes">✔</td>
+            <td class="yes">✔</td>
+          </tr>
+
+          <tr class="cta-row">
+            <td></td>
+            <td><button class="th-btn" onclick="openSignup('silver')">Join Silver</button></td>
+            <td class="gold-col"><button class="th-btn gold-btn" onclick="openSignup('gold')">Join Gold</button></td>
+            <td><button class="th-btn" onclick="openSignup('platinum')">Join Platinum</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="services-inner">
+    <div class="services-header">
+      <p class="section-label">★ What We Clean</p>
+      <h2 class="section-title">Full-Spectrum<br><em>Garment Care</em></h2>
+      <div class="gold-line"></div>
+      <p class="section-desc">From everyday business wear to rare couture — every piece treated with the precision it deserves.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">👔</div>
+        <h3>Dress Shirts</h3>
+        <p>Laundered, starched to your preference, and returned with razor-sharp creases.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🤵</div>
+        <h3>Suits & Blazers</h3>
+        <p>Full dry clean, shape-restoration, and hand-pressing for a boardroom-ready finish.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">👗</div>
+        <h3>Dresses & Gowns</h3>
+        <p>Delicate fabrics handled with white-glove care, from cocktail dresses to couture.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🧥</div>
+        <h3>Coats & Outerwear</h3>
+        <p>Cashmere, wool, leather, suede, and down — cleaned and conditioned to last.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🏠</div>
+        <h3>Household Items</h3>
+        <p>Comforters, duvet covers, drapes, and table linens refreshed and returned pristine.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">💍</div>
+        <h3>Bridal & Formalwear</h3>
+        <p>Preservation cleaning and boxing for wedding gowns, tuxedos, and heirloom pieces.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="testimonials-inner">
+    <div class="testimonials-header">
+      <p class="section-label">★ Client Stories</p>
+      <h2 class="section-title">Trusted by DFW's<br><em>Finest</em></h2>
+      <div class="gold-line center"></div>
+    </div>
+    <div class="testimonials-grid">
+      <div class="tcard">
+        <div class="tcard-stars">★★★★★</div>
+        <p class="tcard-text">"Cowboys Cleaners handles my entire wardrobe. My suits come back better than when I bought them. The concierge service is worth every penny."</p>
+        <div class="tcard-author">— Marcus T., Executive · Dallas</div>
+      </div>
+      <div class="tcard">
+        <div class="tcard-stars">★★★★★</div>
+        <p class="tcard-text">"As a real estate broker, I'm always client-facing. Cowboys Cleaners keeps me impeccable without me even thinking about it. Game changer."</p>
+        <div class="tcard-author">— Sandra L., Broker · Fort Worth</div>
+      </div>
+      <div class="tcard">
+        <div class="tcard-stars">★★★★★</div>
+        <p class="tcard-text">"They cleaned my Chanel blazer and a vintage fur stole flawlessly. I wouldn't trust anyone else with my designer pieces in this city."</p>
+        <div class="tcard-author">— Reyna M., Style Director · Arlington</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COVERAGE -->
+<section class="coverage">
+  <div class="coverage-inner">
+    <p class="section-label">★ Service Area</p>
+    <h2 class="section-title">Serving All of<br><em>DFW Metroplex</em></h2>
+    <div class="coverage-map">🗺️</div>
+    <p class="section-desc" style="margin: 0 auto;">Free pickup & delivery across the entire Dallas–Fort Worth area. Schedule anytime.</p>
+    <div class="coverage-cities">
+      <div class="city-tag">Arlington</div>
+      <div class="city-tag">Mansfield</div>
+      <div class="city-tag">Dallas</div>
+      <div class="city-tag">Fort Worth</div>
+      <div class="city-tag">Grand Prairie</div>
+      <div class="city-tag">Irving</div>
+      <div class="city-tag">Southlake</div>
+      <div class="city-tag">Colleyville</div>
+      <div class="city-tag">Grapevine</div>
+      <div class="city-tag">Keller</div>
+      <div class="city-tag">Midlothian</div>
+      <div class="city-tag">Burleson</div>
+    </div>
+
+    <!-- DROP-OFF LOCATIONS -->
+    <div class="dropoff-header">
+      <div class="gold-line center"></div>
+      <p class="section-label" style="margin-top:1.5rem;">★ Drop-Off Locations</p>
+      <p style="font-size:.95rem;color:rgba(250,246,238,0.65);max-width:500px;margin:0.5rem auto 2rem;line-height:1.7;">Prefer to drop off yourself? Visit any of our three convenient DFW locations.</p>
+    </div>
+    <div class="dropoff-grid">
+      <div class="dropoff-card featured-location">
+        <div class="dropoff-icon">🏭</div>
+        <div class="dropoff-num">Main Plant</div>
+        <h3>Arlington — Park Springs</h3>
+        <p>5350 Park Springs Blvd<br>Arlington, TX</p>
+        <a href="https://maps.google.com/?q=5350+Park+Springs+Blvd+Arlington+TX" target="_blank" class="dropoff-link">Get Directions →</a>
+      </div>
+      <div class="dropoff-card">
+        <div class="dropoff-icon">📍</div>
+        <div class="dropoff-num">Drop Station 01</div>
+        <h3>Arlington — Sublett</h3>
+        <p>4720 W. Sublett Rd, Suite 100<br>Arlington, TX</p>
+        <a href="https://maps.google.com/?q=4720+W+Sublett+Rd+Suite+100+Arlington+TX" target="_blank" class="dropoff-link">Get Directions →</a>
+      </div>
+      <div class="dropoff-card">
+        <div class="dropoff-icon">📍</div>
+        <div class="dropoff-num">Drop Station 02</div>
+        <h3>Mansfield</h3>
+        <p>701 E. Debbie Lane, Suite 101<br>Mansfield, TX</p>
+        <a href="https://maps.google.com/?q=701+E+Debbie+Lane+Suite+101+Mansfield+TX" target="_blank" class="dropoff-link">Get Directions →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="nav-logo">
+          <div class="nav-star">⭐</div>
+          <div>
+            <div class="nav-brand">Cowboys Cleaners</div>
+            <div class="nav-sub">Luxury Garment Care · DFW</div>
+          </div>
+        </div>
+        <p>White-glove dry cleaning membership for the DFW Metroplex's most discerning clientele.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Service</h4>
+        <ul>
+          <li><a href="#plans">Memberships</a></li>
+          <li><a href="#services">What We Clean</a></li>
+          <li><a href="#how">How It Works</a></li>
+          <li><span>Schedule Pickup</span></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><span>📍 5350 Park Springs Blvd, Arlington TX</span></li>
+          <li><span>📞 (817) 000-0000</span></li>
+          <li><span>✉️ info@cowboyscleaners.com</span></li>
+          <li><span>⏰ Mon–Sat · 7am–7pm</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Cowboys Cleaners · Powered by Sublett Cleaners · 5350 Park Springs Blvd, Arlington, TX</p>
+      <p style="color: rgba(138,143,168,0.4);">Privacy · Terms · Powered by PayPal</p>
+    </div>
+  </div>
+</footer>
+
+<!-- SIGNUP MODAL -->
+<div class="modal-overlay" id="modal">
+  <div class="modal modal-large">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <p class="modal-tier" id="modal-tier">★ Silver Tier</p>
+    <h2 id="modal-title">The Essential</h2>
+    <p class="modal-subtitle" id="modal-price"></p>
+
+    <div class="modal-sections">
+
+      <!-- SECTION 1: PERSONAL INFO -->
+      <div class="modal-section">
+        <div class="modal-section-label">01 — Personal Information</div>
+        <div class="modal-grid-2">
+          <div class="modal-field">
+            <label>First Name *</label>
+            <input type="text" placeholder="First name" id="m-first" />
+          </div>
+          <div class="modal-field">
+            <label>Last Name *</label>
+            <input type="text" placeholder="Last name" id="m-last" />
+          </div>
+        </div>
+        <div class="modal-grid-2">
+          <div class="modal-field">
+            <label>Email Address *</label>
+            <input type="email" placeholder="email@example.com" id="m-email" />
+          </div>
+          <div class="modal-field">
+            <label>Phone Number *</label>
+            <input type="tel" placeholder="(817) 000-0000" id="m-phone" />
+          </div>
+        </div>
+      </div>
+
+      <!-- SECTION 2: ADDRESS & ZIP -->
+      <div class="modal-section">
+        <div class="modal-section-label">02 — Pickup Address</div>
+        <div class="modal-field">
+          <label>Street Address *</label>
+          <input type="text" placeholder="123 Main St" id="m-street" />
+        </div>
+        <div class="modal-grid-3">
+          <div class="modal-field">
+            <label>City *</label>
+            <input type="text" placeholder="Arlington" id="m-city" />
+          </div>
+          <div class="modal-field">
+            <label>ZIP Code *</label>
+            <input type="text" placeholder="76017" id="m-zip" maxlength="5" />
+          </div>
+          <div class="modal-field">
+            <label>Apt / Suite</label>
+            <input type="text" placeholder="Apt 4B" id="m-apt" />
+          </div>
+        </div>
+        <div class="modal-field">
+          <label>Preferred Pickup Day *</label>
+          <select id="m-day">
+            <option value="">Select your pickup day</option>
+            <option>Monday</option>
+            <option>Tuesday</option>
+            <option>Wednesday</option>
+          </select>
+        </div>
+        <div class="modal-field">
+          <label>Preferred Pickup Time</label>
+          <select id="m-time">
+            <option>Morning (8am – 11am)</option>
+            <option>Midday (11am – 2pm)</option>
+            <option>Afternoon (2pm – 6pm)</option>
+            <option>Evening (6pm – 8pm)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- SECTION 3: CARE INSTRUCTIONS -->
+      <div class="modal-section">
+        <div class="modal-section-label">03 — Personal Care Preferences</div>
+        <p class="modal-hint">Tell us exactly how you like your garments — we keep this on file for every order.</p>
+        <div class="modal-grid-2">
+          <div class="modal-field">
+            <label>Shirt Starch Preference</label>
+            <select id="m-starch">
+              <option>No starch</option>
+              <option>Light starch</option>
+              <option>Medium starch</option>
+              <option>Heavy starch</option>
+            </select>
+          </div>
+          <div class="modal-field">
+            <label>Crease Preference (Pants)</label>
+            <select id="m-crease">
+              <option>Standard crease</option>
+              <option>No crease</option>
+              <option>Sharp crease</option>
+            </select>
+          </div>
+        </div>
+        <div class="modal-grid-2">
+          <div class="modal-field">
+            <label>Hanger Preference</label>
+            <select id="m-hanger">
+              <option>Wire hangers</option>
+              <option>Premium plastic hangers</option>
+              <option>Folded (no hangers)</option>
+            </select>
+          </div>
+          <div class="modal-field">
+            <label>Fragrance / Scent</label>
+            <select id="m-scent">
+              <option>Standard (no preference)</option>
+              <option>Fragrance-free / unscented</option>
+              <option>Light fresh scent</option>
+            </select>
+          </div>
+        </div>
+        <div class="modal-field">
+          <label>Special Instructions / Allergies / Notes</label>
+          <textarea id="m-notes" placeholder="e.g. Always hang suits in garment bags, no bleach on white shirts, handle vintage jacket with extra care..." rows="3"></textarea>
+        </div>
+      </div>
+
+      <!-- SECTION 4: PAYMENT -->
+      <div class="modal-section">
+        <div class="modal-section-label">04 — Secure Payment via PayPal</div>
+        <p class="modal-hint">Your subscription begins after your first pickup. Cancel anytime — no long-term contracts.</p>
+        <div class="modal-paypal-area" id="modal-paypal"></div>
+        <p class="modal-note">🔒 Encrypted & secure · Powered by PayPal · First month discounted · Renews monthly</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script>
+  // ── PAYPAL PLAN IDs ── (replace with your real PayPal subscription plan IDs)
+  const PLANS = {
+    silver:   { label: '★ Silver Tier', name: 'The Essential',  price: '🔥 First month $149 · then $199/mo', planId: 'P-9D873216A4338423XNIB2OIQ' },
+    gold:     { label: '★★ Gold Tier',  name: 'The Executive',  price: '🔥 First month $249 · then $299/mo', planId: 'P-88H97654M5098490MNIB2PVY' },
+    platinum: { label: '★★★ Platinum',  name: 'The Concierge', price: '🔥 First month $449 · then $499/mo', planId: 'P-4DC60470K6343722HNIB2RHI' },
+  };
+
+  function openSignup(key) {
+    const plan = PLANS[key];
+    document.getElementById('modal-tier').textContent = plan.label;
+    document.getElementById('modal-title').textContent = plan.name;
+    document.getElementById('modal-price').textContent = plan.price;
+    document.getElementById('modal').classList.add('open');
+
+    // Render PayPal button fresh each time
+    const container = document.getElementById('modal-paypal');
+    container.innerHTML = '';
+    paypal.Buttons({
+      style: { shape: 'rect', color: key === 'gold' ? 'gold' : 'black', layout: 'horizontal', label: 'subscribe', height: 44, tagline: false },
+      createSubscription: function(data, actions) {
+        return actions.subscription.create({
+          plan_id: plan.planId,
+          application_context: {
+            brand_name: 'Cowboys Cleaners',
+            locale: 'en-US',
+            shipping_preference: 'NO_SHIPPING',
+            user_action: 'SUBSCRIBE_NOW',
+            return_url: window.location.href + '?success=1',
+            cancel_url: window.location.href + '?cancel=1'
+          }
+        });
+      },
+      onApprove: function(data) { showSuccess(plan.name, data.subscriptionID); },
+      onError: function(err) { console.error(err); alert('Payment issue — please try again or call us directly.'); }
+    }).render('#modal-paypal');
+  }
+
+  // ── COUNTDOWN TIMER (48 hours from first visit) ──
+  const TIMER_KEY = 'cc_offer_end';
+  let endTime = localStorage.getItem(TIMER_KEY);
+  if (!endTime) {
+    endTime = Date.now() + 48 * 60 * 60 * 1000;
+    localStorage.setItem(TIMER_KEY, endTime);
+  }
+  function updateCountdown() {
+    const diff = Math.max(0, endTime - Date.now());
+    const h = Math.floor(diff / 3600000);
+    const m = Math.floor((diff % 3600000) / 60000);
+    const s = Math.floor((diff % 60000) / 1000);
+    document.getElementById('cd-h').textContent = String(h).padStart(2,'0');
+    document.getElementById('cd-m').textContent = String(m).padStart(2,'0');
+    document.getElementById('cd-s').textContent = String(s).padStart(2,'0');
+    if (diff > 0) setTimeout(updateCountdown, 1000);
+  }
+  updateCountdown();
+
+  let activePlan = null;
+
+  function closeModal() {
+    document.getElementById('modal').classList.remove('open');
+  }
+
+  function showSuccess(planName, subId) {
+    document.getElementById('modal').classList.remove('open');
+    const msg = document.createElement('div');
+    msg.style.cssText = `position:fixed;inset:0;z-index:2000;background:rgba(5,8,18,0.96);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;text-align:center;padding:2rem;`;
+    msg.innerHTML = `
+      <div style="max-width:480px">
+        <div style="font-size:4rem;margin-bottom:1.5rem">🤠⭐</div>
+        <h2 style="font-size:2.5rem;color:#e8c97a;margin-bottom:1rem">Welcome to Cowboys Cleaners!</h2>
+        <p style="color:#c9a84c;font-family:'Barlow Condensed',sans-serif;letter-spacing:.2em;text-transform:uppercase;font-size:.75rem;margin-bottom:1.5rem">${planName} Member</p>
+        <p style="color:rgba(250,246,238,0.75);font-family:'Barlow',sans-serif;line-height:1.7;margin-bottom:2rem">Your subscription is confirmed. We'll contact you within 24 hours to confirm your first pickup. Welcome to DFW's most elite garment care service.</p>
+        <p style="color:#8a8fa8;font-family:'Barlow',sans-serif;font-size:.8rem">Subscription ID: ${subId}</p>
+        <button onclick="this.parentElement.parentElement.remove()" style="margin-top:2rem;background:#c9a84c;color:#0a0f1e;border:none;padding:.75rem 2rem;font-family:'Barlow Condensed',sans-serif;font-size:.85rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;border-radius:2px;cursor:pointer">Close</button>
+      </div>`;
+    document.body.appendChild(msg);
+  }
+
+  document.getElementById('modal').addEventListener('click', function(e) {
+    if (e.target === this) closeModal();
+  });
+</script>
+</body>
+</html>
